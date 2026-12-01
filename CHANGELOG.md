@@ -1,5 +1,8 @@
 # Changelog
 
+## [0.4.2] - 2026-12-01 (batch 22)
+- Status badge 'In progress' to match the populated registers; status moved from the title.
+
 ## [0.4.1] - 2026-11-03
 - README expanded: status, why a house handover pack, structure diagram, modification register and open checks inline, maintenance highlights, never-bypass list.
 

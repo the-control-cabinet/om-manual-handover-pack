@@ -1,11 +1,10 @@
-# Operations and Maintenance (O&M) Manual: The House as a Handover Pack (Design Stage)
-
+# Operations and Maintenance (O&M) Manual: The House as a Handover Pack
 **The house's building services documented as a BMS/M&E handover pack: an asset register, as-built and modification records, points schedules, sequences of operation, a planned maintenance schedule (boiler service, unvented cylinder checks, expansion vessels, controls batteries, ESP backups), safety-critical devices, and reversal procedures, structured the way a client receives a building at practical completion.**
 
 [![YouTube](https://img.shields.io/badge/YouTube-The%20Control%20Cabinet-red?logo=youtube)](https://www.youtube.com/channel/UC5Cupmz7vlfcodpCX7k8iuQ)
-[![Portfolio](https://img.shields.io/badge/Portfolio-the--control--cabinet-24292f?logo=github)](https://github.com/the-control-cabinet/the-control-cabinet)
+[![Portfolio](https://img.shields.io/badge/Portfolio-the--control--cabinet-24292f?logo=github)](https://github.com/the-control-cabinet)
 ![Domain](https://img.shields.io/badge/BMS-O%26M%20handover-blue)
-![Status](https://img.shields.io/badge/Status-Design%20stage-yellow)
+![Status](https://img.shields.io/badge/Status-In%20progress-yellow)
 
 > **The short version:**
 > - **Asset register:** every plant item and controller with make/model, location (generic), install date, service interval.
